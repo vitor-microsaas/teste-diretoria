@@ -1,0 +1,23 @@
+# CODEOWNERS — cérebro da diretoria
+#
+# Toda promoção a `main` neste cérebro é sensível e exige aprovação dos sócios.
+# Esta regra estava só em texto (CLAUDE.md, MAPA.md, inbox/CLAUDE.md); aqui ela
+# vira config de repo, lida pelo GitHub.
+#
+# Pré-requisito pra esse arquivo ter efeito: branch protection ativada em `main`
+# com "Require review from Code Owners". Veja onboarding/SETUP.md, seção
+# "branch protection".
+#
+# O time `@{{ORG}}/socios` precisa existir na organização do GitHub e conter
+# todos os diretores com permissão de review.
+
+# Catch-all: qualquer arquivo neste repo requer aprovação de sócio.
+*               @{{ORG}}/socios
+
+# Reforços explícitos pra áreas mais sensíveis (já cobertas pelo catch-all,
+# documentadas aqui pra leitura humana e pra resistir a edição acidental do
+# catch-all).
+/areas/         @{{ORG}}/socios
+/empresa/       @{{ORG}}/socios
+/agentes/       @{{ORG}}/socios
+/.github/       @{{ORG}}/socios
